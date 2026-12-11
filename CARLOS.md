@@ -1,0 +1,5 @@
+Participé activamente en la revisión y organización del proyecto, realizando aportes relacionados con el diseño y documentación de las directivas de grupo (GPO) para los equipos Windows. Trabajé en la definición de las políticas de seguridad del dominio, las restricciones de acceso al Panel de control y el bloqueo de dispositivos de almacenamiento USB para los usuarios del grupo GG_Estudiantes.
+
+También contribuí con la revisión de las verificaciones del cliente Windows, correspondientes a E8 y V10, analizando los resultados obtenidos mediante los comandos gpresult /r, whoami /groups y net accounts, con el propósito de identificar las directivas aplicadas y las limitaciones del equipo al no estar unido a un dominio de Active Directory.
+
+Adicionalmente, apoyé la revisión general del manual, la organización de las evidencias, la comprobación de la coherencia entre las actividades E1-E8 y los criterios de aceptación V1-V10, así como la revisión de la presentación y documentación final del proyecto para garantizar que la información estuviera clara, ordenada y correctamente sustentada.
